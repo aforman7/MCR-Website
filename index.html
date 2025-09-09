@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCR Inc.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Hero -->
+  <header class="bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold">MCR Inc.</h1>
+      <p class="mt-4 text-lg md:text-xl">Reliable repairs. Honest service. Affordable prices.</p>
+      <a href="#contact" class="mt-6 inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition">Book an Appointment</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">About Us</h2>
+        <p class="mb-4">At MCR Inc., we’ve been serving the community with quality car repair and maintenance for over 50 years. Our certified mechanics take pride in providing honest advice, dependable work, and friendly service.</p>
+        <p>Whether it’s routine maintenance, major repairs, or a quick check-up, we’re here to get you back on the road safely.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Mechanic at work" class="rounded-2xl shadow-md">
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-12">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl shadow p-6">
+          <h3 class="text-xl font-semibold mb-2">Oil Change</h3>
+          <p>Quick and affordable oil & filter changes to keep your engine running smoothly.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <h3 class="text-xl font-semibold mb-2">Brake Service</h3>
+          <p>Brake inspections, pad replacement, and full system repairs for your safety.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <h3 class="text-xl font-semibold mb-2">Diagnostics</h3>
+          <p>State-of-the-art tools to quickly find and fix issues with your vehicle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+      <p class="mb-6">Have questions or need an appointment? Call or message us today.</p>
+      <p class="font-semibold">📞 (304) 329-3996</p>
+      <p class="mb-6">📍 2677 N Preston Hwy Albright, WV 26519</p>
+      <a href="mailto:info@formanauto.com" class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition">Email Us</a>
+      <div class="mt-10">
+        <!-- Google Maps Embed -->
+        <iframe class="w-full h-64 rounded-2xl shadow-md" 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3078.8463391557075!2d-79.64681532391832!3d39.49538421119952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x884aa7363d8fa7df%3A0xf853b970e90c4146!2s2677%20N%20Preston%20Hwy%2C%20Albright%2C%20WV%2026519!5e0!3m2!1sen!2sus!4v1757458848287!5m2!1sen!2sus"
+          allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>&copy; <span id="year"></span> MCR Inc. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
