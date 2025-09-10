@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+
+# Node/JS dependencies (if any)
+node_modules/
+
+# VS Code workspace settings
+.vscode/
+# really really hope this works
